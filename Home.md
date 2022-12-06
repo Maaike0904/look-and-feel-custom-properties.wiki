@@ -1,8 +1,17 @@
 ### Analyseren
+
+***
+
 ### Ontwerpen
+
+***
+
 
 
 ### Bouwen
+
+***
+
 
 Let op de volgende onderdelen:
 * Dry
@@ -13,4 +22,9 @@ Let op de volgende onderdelen:
 * Denk ik componenten (partials en blokken)
 
 ### Integreren
+
+***
+
 ### Testen
+
+***
