@@ -2,6 +2,8 @@
 
 ***
 
+_Bekijk welke elementen in de living styleguide geschreven kunnen worden als custom properties in CSS. Denk bijvoorbeeld aan kleuren, spacing en font-sizes. Wanneer je jezelf aan het herhalen bent, bekijk dan of je custom properties kan inzetten._
+
 ### Ontwerpen
 
 ***
@@ -28,3 +30,8 @@ Let op de volgende onderdelen:
 ### Testen
 
 ***
+
+Deze opdracht is done als je:
+ custom properties gebruikt
+ een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
+ container queries of media queries op basis van styles hebt gebruikt
