@@ -16,8 +16,10 @@ Om voor nog meer overzicht te zorgen staan alle elementen onder elkaar en alle w
 
 🌐 Daarvan kun je _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L134)**_ een voorbeeld zien.
 
-## @mediaqueries
+## @mediaquery
+Ik heb geprobeerd om een mediaquery toe te passen op de styleguide. Het is mij niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt hij goed op de iPad en mobiel.
 
+🌐 Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L259-L269)**_ het stukje van de mediaquery.
 
 
 > Deze opdracht is done als je:
