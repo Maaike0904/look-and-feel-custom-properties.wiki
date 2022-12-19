@@ -2,13 +2,13 @@ We hebben in de styleguide Nazneen's menu gebruikt. Zij had van de kleuren daarv
 
 Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb ik verschillende variabelen aangemaakt. 
 
-Bekijk hier de code naar de variabelen binnen de `:ROOT`: https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L1-L12
+Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L1-L12)**_ de code naar de variabelen binnen de `:ROOT`
 
 
-Deze opdracht is done als je:
- custom properties gebruikt
- een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
- container queries of media queries op basis van styles hebt gebruikt
+> Deze opdracht is done als je:
+>  custom properties gebruikt
+>  een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
+>  container queries of media queries op basis van styles hebt gebruikt
 
 ## Dry
 
