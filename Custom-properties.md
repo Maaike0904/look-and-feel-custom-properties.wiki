@@ -1,14 +1,8 @@
-_Bekijk welke elementen in de living styleguide geschreven kunnen worden als custom properties in CSS. Denk bijvoorbeeld aan kleuren, spacing en font-sizes. Wanneer je jezelf aan het herhalen bent, bekijk dan of je custom properties kan inzetten._
+We hebben in de styleguide Nazneen's menu gebruikt. Zij had van de kleuren daarvan al custom properties gemaakt. Ik vond alleen de namen nog te onduidelijk, dus daar had ik andere namen aan gegeven en sommige kleuren die niet werden gebruikt heb ik verwijderd zodat er geen onnodige dingen in stonden. Ik heb daarnaast verder gekeken naar wat voor elementen ik nog meer om kon zetten naar custom properties. 
 
-Om custom properties toe te voegen aan een al bestaand product, ben ik begonnen met het analyseren van de CSS code van mijn pagina. Hier ben ik op zoek gegaan naar veel voorkomende waardes voor kleuren en spacing. Hier heb ik initeel een paar verschillende variabele voor geinitialiseerd door gebruik te maken van :root en de --variabele-naam syntax om variabele aan te maken in de root van het bestand.
+Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb ik verschillende variabelen aangemaakt. 
 
-Let op de volgende onderdelen:
-* Dry
-* Leesbaarheid
-* Is het duidelijk voor teamleden?
-* Begin met custom properties, reset en utility classes
-* Voeg comments toe waar nodig
-* Denk ik componenten (partials en blokken)
+Bekijk hier de code naar de variabelen binnen de `:ROOT`: https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L1-L12
 
 
 Deze opdracht is done als je:
