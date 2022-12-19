@@ -19,6 +19,8 @@ Om voor nog meer overzicht te zorgen staan alle elementen onder elkaar en alle w
 ## @mediaquery
 Ik heb geprobeerd om een mediaquery toe te passen op de styleguide. Het is mij niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt hij goed op de iPad en mobiel.
 
+![WhatsApp Image 2022-12-19 at 17 55 37](https://user-images.githubusercontent.com/112861144/208478945-f843ae1a-55ed-453f-965e-90f7a87d5cc6.jpeg]
+
 🌐 Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L259-L269)**_ het stukje van de mediaquery.
 
 
