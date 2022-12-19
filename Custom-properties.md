@@ -4,12 +4,6 @@ Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb i
 
 🌐 Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L1-L12)**_ de code naar de variabelen binnen de `:ROOT`
 
-
-> Deze opdracht is done als je:
->  custom properties gebruikt
->  een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
->  container queries of media queries op basis van styles hebt gebruikt
-
 ## Dry
 
 
@@ -17,3 +11,10 @@ Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb i
 ## Leesbaarheid
 Om de code voor jezelf, maar ook voor anderen beter leesbaar te maken heb ik verschillende comments toegevoegd. Deze comments geven informatie over welk onderwerp het stukje code eronder gaat.
 _**[Hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L94)**_ is een voorbeeld van zo'n comment. 
+
+
+
+> Deze opdracht is done als je:
+>  custom properties gebruikt
+>  een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
+>  container queries of media queries op basis van styles hebt gebruikt
