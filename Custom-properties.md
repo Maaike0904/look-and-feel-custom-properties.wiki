@@ -2,7 +2,7 @@ We hebben in de styleguide Nazneen's menu gebruikt. Zij had van de kleuren daarv
 
 Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb ik verschillende variabelen aangemaakt. 
 
-🌐 Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L127)**_ de code naar de variabelen binnen de `:ROOT`
+🌐 Bekijk _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L98)**_ de code naar de variabelen binnen de `:ROOT`
 
 ## Dry
 
