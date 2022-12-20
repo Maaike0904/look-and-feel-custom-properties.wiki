@@ -14,7 +14,7 @@ Om de code voor jezelf, maar ook voor anderen beter leesbaar te maken heb ik ver
 
 Om voor nog meer overzicht te zorgen staan alle elementen onder elkaar en alle waardes van de elementen ook. Onder en boven ieder stukje van een element heb ik een witregel toegevoegd zodat het duidelijk gegroepeerd staat.
 
-🌐 Daarvan kun je _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L134)**_ een voorbeeld zien.
+🌐 Daarvan kun je _**[hier](hhttps://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L127)**_ een voorbeeld zien.
 
 ## @mediaquery
 Ik heb geprobeerd om een mediaquery toe te passen op de styleguide. Het is mij niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt hij goed op de iPad en mobiel.
