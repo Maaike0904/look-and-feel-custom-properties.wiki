@@ -14,7 +14,7 @@ Om voor nog meer overzicht te zorgen staan alle elementen onder elkaar en alle w
 🌐 Daarvan kun je _**[hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L127)**_ een voorbeeld zien.
 
 ## @mediaquery
-Ik heb geprobeerd om een mediaquery toe te passen op de styleguide. Het is mij niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt hij goed op de iPad en mobiel.
+We hebben geprobeerd om een mediaquery toe te passen op de styleguide. Het is ons niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt hij goed op de iPad en mobiel. De media query is vooral ingezet om de breedte van de navigatie te veranderen. In de volgende sprint zal ik gebruik te maken van container queries.
 
 ![WhatsApp Image 2022-12-19 at 17 55 37](https://user-images.githubusercontent.com/112861144/208478945-f843ae1a-55ed-453f-965e-90f7a87d5cc6.jpeg)
 
