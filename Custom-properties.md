@@ -6,7 +6,7 @@ Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb i
 
 ## Leesbaarheid
 Om de code voor jezelf, maar ook voor anderen beter leesbaar te maken heb ik verschillende comments toegevoegd. Deze comments geven informatie over welk onderwerp het stukje code eronder gaat.
-<br>🌐 _**[Hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L94)**_ is een voorbeeld van zo'n comment. 
+<br>🌐 _**[Hier](https://github.com/Maaike0904/look-and-feel-custom-properties/blob/main/landing%20page.css#L87)**_ is een voorbeeld van zo'n comment. 
 
 Om voor nog meer overzicht te zorgen staan alle elementen onder elkaar en alle waardes van de elementen ook. Onder en boven ieder stukje van een element heb ik een witregel toegevoegd zodat het duidelijk gegroepeerd staat.
 
