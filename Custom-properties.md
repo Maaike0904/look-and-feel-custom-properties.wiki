@@ -1,3 +1,4 @@
+## Dry
 We hebben in de styleguide Nazneen's menu gebruikt. Zij had van de kleuren daarvan al custom properties gemaakt. Ik vond alleen de namen nog te onduidelijk, dus daar had ik andere namen aan gegeven en sommige kleuren die niet werden gebruikt heb ik verwijderd zodat er geen onnodige dingen in stonden. Ik heb daarnaast verder gekeken naar wat voor elementen ik nog meer om kon zetten naar custom properties. 
 
 Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb ik verschillende variabelen aangemaakt. 
